@@ -1,0 +1,26 @@
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="BlueBallGame.css">
+    <title>Blue Ball Game</title>
+</head>
+
+<body>
+    <div class="slideContainer">
+        <p>Welcome to Blue Ball Game.</p>
+        <p>A random number is targeted. Slide the slider and guess the number</p>
+        <p>If target number is less than guess the ball will turn to yellow, if target value is greater than ball will
+            turn red.</p>
+        <p>If target number is equal to guess number than ball will turn to green colour.</p>
+
+        <input type="range" min="1" max="10" value="5" class="slider">
+        <button type="submit" id="submitButton">Submit</button>
+        
+        <div id="ballContainer"></div>
+    </div>
+    <script src="BlueBallGame.js" defer></script>
+</body>
+
+</html>
