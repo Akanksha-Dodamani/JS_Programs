@@ -13,8 +13,13 @@ for (let i = 1; i <= 10; i++) {
 const randomNumber = Math.floor(Math.random() * 10) + 1;
 console.log("Target Number (for testing):", randomNumber);
 
+let attempts = 0;
+let maxAttempts = 6;
+
 submitButton.addEventListener('click', () => {
     const guess = parseInt(slider.value);
+    attempts++;
+
 
     for (let i = 1; i <= 10; i++) {
         const ball = document.getElementById(`ball-${i}`);
@@ -27,6 +32,7 @@ submitButton.addEventListener('click', () => {
     if (guess === randomNumber) {
         guessedBall.style.backgroundColor = 'green';
         guessedBall.style.color = 'black';
+        alert("Congratulations! You've guessed the correct number!");
     } else if (guess < randomNumber) {
         guessedBall.style.backgroundColor = 'yellow';
         guessedBall.style.color = 'black';
@@ -34,4 +40,10 @@ submitButton.addEventListener('click', () => {
         guessedBall.style.backgroundColor = 'red';
         guessedBall.style.color = 'black';
     }
+
+    if (attempts === maxAttempts && guess !== randomNumber) {
+        alert(`Game Over! The target number was ${randomNumber}`);
+        submitButton.disabled = true;
+    }
 });
+
