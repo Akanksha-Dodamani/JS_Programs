@@ -1,0 +1,29 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+}
+
+h2 {
+    margin-top: 40px;
+}
+
+.container {
+    max-width: 600px;
+    margin: auto;
+}
+
+input, select, button {
+    margin: 5px 0;
+    padding: 8px;
+    width: 100%;
+}
+
+.account-box {
+    background: #f1f1f1;
+    padding: 10px;
+    margin-top: 10px;
+}
+
+.account-box p {
+    margin: 5px 0;
+}
